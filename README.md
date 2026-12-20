@@ -36,17 +36,17 @@
 ## Latest reading
 
 <!-- latest:start -->
-**Latest reading: September 2026.** Banks held CLP 94.5 trillion of demand and CLP 132.2 trillion of term deposits in September 2026; mutual funds held 14% of the term deposits. Deposit costs kept rising after the last hike but barely fell after the last cut (system beta 0.69 for the hikes, 3 months after).
+**Latest reading: October 2026.** Banks held CLP 95.1 trillion of demand and CLP 136.1 trillion of term deposits in October 2026; mutual funds held 14% of the term deposits. Banks passed on more of the rate hikes than of the cuts (system beta 1.03 for the hikes, 3 months after).
 
 | Indicator | Latest | Month before | Change | Note |
 |---|---:|---:|---:|---|
-| Demand deposits, all banks | CLP 94.5 tn | CLP 91.5 tn | +3.2% |  |
-| Term deposits, all banks | CLP 132.2 tn | CLP 130.7 tn | +1.1% |  |
-| Share of term deposits held by mutual funds | 14.1% | 14.6% | -0.5 pp |  |
+| Demand deposits, all banks | CLP 95.1 tn | CLP 94.5 tn | +0.7% |  |
+| Term deposits, all banks | CLP 136.1 tn | CLP 132.2 tn | +3.0% |  |
+| Share of term deposits held by mutual funds | 13.8% | 14.1% | -0.3 pp |  |
 | Cost of term deposits, all banks | 4.3% | 4.3% | -0.0 pp |  |
-| Policy rate (TPM), month end | 4.5% | 4.5% | +0.0 pp |  |
+| Policy rate (TPM), month end | 4.0% | 4.0% | +0.0 pp |  |
 
-*Updated automatically on 2026-11-20 from the CMF and Banco Central. CLP tn = CLP trillion (10^12). A note gives the month when an indicator lags the others.*
+*Updated automatically on 2026-12-20 from the CMF and Banco Central. CLP tn = CLP trillion (10^12). A note gives the month when an indicator lags the others.*
 <!-- latest:end -->
 
 ## Findings
